@@ -1,14 +1,14 @@
-1-
+1- blink+helloWorld Tasks
 https://wokwi.com/projects/482587905583120385
 
-2-
+2- Deleting a Task after it is run for a few times
 https://wokwi.com/projects/482589274049436673
 
-3-
+3- Working with queues
 https://wokwi.com/projects/482595869237955585
 
-4-
+4- Working with queues sent from ISR
 https://wokwi.com/projects/482600538299948033
 
-5-
+5- Working with binary Semaphores
 https://wokwi.com/projects/482659869750287361
